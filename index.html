@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Guilherme Paes</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header>
+    <h1>Guilherme Oliveira Paes</h1>
+    <nav>
+        <a href="#sobre">Sobre Mim</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section id="sobre">
+    <h2>Sobre Mim</h2>
+    <p>Olá! Meu nome é Guilherme Oliveira Paes, sou estudante e estou aprendendo desenvolvimento web. Este é meu primeiro site de portfólio.</p>
+</section>
+
+<section id="formacao">
+    <h2>Formação</h2>
+    <p>Curso: CST ANÁLISE E DESENVOLVIMENTO DE SISTEMAS - DISTÂNCIA</p>
+    <p>Instituição: UNINTER</p>
+    <p>Conhecimentos: HTML, CSS, JavaScript básico</p>
+</section>
+
+<section id="portfolio">
+    <h2>Portfólio</h2>
+    <ul>
+        <li>Projeto 1: Página simples em HTML</li>
+        <li>Projeto 2: Site com CSS</li>
+        <li>Projeto 3: Formulário de contato</li>
+    </ul>
+</section>
+
+<section id="contato">
+    <h2>Contato</h2>
+    <form onsubmit="enviarFormulario(event)">
+        <input type="text" placeholder="Nome" required><br>
+        <input type="email" placeholder="Email" required><br>
+        <textarea placeholder="Mensagem" required></textarea><br>
+        <button type="submit">Enviar</button>
+    </form>
+    <p id="mensagem"></p>
+</section>
+
+<footer>
+    <p>© 2026 - Guilherme Paes</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
